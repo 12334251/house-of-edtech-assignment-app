@@ -4,7 +4,7 @@ A React Native (Expo) application bridging a web portal with a native, high-perf
 
 ## 🛠 Tech Stack
 
-* **Framework:** Expo SDK 52 (New Architecture Enabled)
+* **Framework:** Expo SDK 54 (New Architecture Enabled)
 * **Routing:** `expo-router` (File-based routing)
 * **Styling:** NativeWind (Tailwind CSS) + React Native Paper
 * **Video:** `expo-video` (Modern HLS handling)
